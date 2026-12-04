@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:MetaAhorroMVVM.ViewModels"
+             x:Class="MetaAhorroMVVM.Views.AhorroPage"
+             x:DataType="vm:AhorroViewModel" BackgroundColor="#F1F5F3">
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="12" MaximumWidthRequest="520">
+            <Label Text="Control de una meta de ahorro" FontSize="26" FontAttributes="Bold" TextColor="#176B55" />
+            <Label Text="Captura las cantidades para conocer tu avance." TextColor="#40554D" />
+            <Label Text="Meta de ahorro ($)" TextColor="#20352D" />
+            <Entry Text="{Binding Meta, Mode=TwoWay}" Keyboard="Numeric" Placeholder="10000" BackgroundColor="White" TextColor="#20352D" PlaceholderColor="#65756E" />
+            <Label Text="Ahorro actual ($)" TextColor="#20352D" />
+            <Entry Text="{Binding AhorroActual, Mode=TwoWay}" Keyboard="Numeric" Placeholder="3000" BackgroundColor="White" TextColor="#20352D" PlaceholderColor="#65756E" />
+            <Label Text="Nueva aportación ($)" TextColor="#20352D" />
+            <Entry Text="{Binding NuevaAportacion, Mode=TwoWay}" Keyboard="Numeric" Placeholder="4000" BackgroundColor="White" TextColor="#20352D" PlaceholderColor="#65756E" />
+            <Button Text="Calcular" Command="{Binding CalcularCommand}" BackgroundColor="#176B55" TextColor="White" CornerRadius="10" />
+            <Label Text="{Binding Mensaje}" TextColor="#B42318" />
+            <Border BackgroundColor="White" Stroke="#D1E0D9" StrokeShape="RoundRectangle 12" Padding="18">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="Resultados" FontSize="20" FontAttributes="Bold" TextColor="#176B55" />
+                    <Label Text="Ahorro acumulado" TextColor="#40554D" />
+                    <Label Text="{Binding Acumulado}" FontSize="24" FontAttributes="Bold" TextColor="#20352D" />
+                    <Label Text="Porcentaje de avance" TextColor="#40554D" />
+                    <Label Text="{Binding Porcentaje}" FontSize="22" TextColor="#20352D" />
+                    <Label Text="Categoría" TextColor="#40554D" />
+                    <Label Text="{Binding Categoria}" FontSize="20" FontAttributes="Bold" TextColor="#176B55" />
+                </VerticalStackLayout>
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

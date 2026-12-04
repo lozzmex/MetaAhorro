@@ -1,0 +1,5 @@
+Abrir MetaAhorroMVVM.sln en Visual Studio 2022 con la carga de trabajo .NET MAUI y SDK .NET 8 instalados. Restaurar NuGet y seleccionar Windows Machine o Android.
+
+Captura válida: 10000, 3000, 4000 -> $7,000.00, 70.00 %, Avanzado (formato según región).
+Captura de validación: después de calcular, cambiar meta a 0 y pulsar Calcular. Los resultados deben quedar vacíos y aparecer el mensaje.
+No se incluyen capturas de ejecución porque el entorno de creación no dispone de .NET MAUI.
